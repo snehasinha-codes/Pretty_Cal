@@ -1,0 +1,105 @@
+body{
+    background-color: #FFF9FC;
+    color: #9a0641;
+}
+
+.calculator {
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    justify-content: flex-start;
+    width: 350px;
+    height: 520px;
+    margin: 80px auto;
+    border: solid #fd5699 5px;
+    border-radius: 15px;
+    background-color: #FFF0F5;
+}
+
+header{
+    border-radius: 10px 10px 0 0;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    padding: 0 24px;
+    background-color: #f9dae7;
+}
+
+.display {
+    display: flex;
+    box-sizing: border-box;
+    margin: 15px;
+    height: 90px;
+    min-height: 90px;
+    align-items: center;
+    justify-content: flex-end;
+    padding: 10px 15px;
+    background-color: #FFF9FC;
+    border: thin solid seashell;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.display h3 {
+    margin: 0;
+    max-width: 100%;
+    overflow-wrap: anywhere;
+    text-align: right;
+    font-size: 18px;
+}
+
+.buttons {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+    margin: 10px;
+}
+
+.buttons button{
+    box-sizing: border-box;
+    display: grid;
+    place-items: center;
+    height: 46px;
+    padding: 0;
+    border: 1px solid #fd5699;
+    border-radius: 8px;
+    color: #9a0641;
+    line-height: 1;
+    transition: filter 0.15s ease;
+}
+
+.buttons button:not(:last-child):hover {
+    filter: brightness(0.94);
+}
+
+.buttons button:nth-child(4n) {
+    background-color: #F9C9DC;
+}
+
+.buttons button:nth-child(-n+3) {
+    background-color: #F9C9DC;
+}
+
+.buttons button:nth-child(17) {
+    background-color: #FFE0EC;
+    color: #E85A9C;
+    font-size: 22px;
+}
+
+.heart-button.active {
+    background-color: #E85A9C;
+    color: white;
+}
+
+.buttons button:last-child {
+    background-color: #E85A9C;
+    color: white;
+}
+
+.buttons button:last-child:hover {
+    background-color: #D94389;
+}
